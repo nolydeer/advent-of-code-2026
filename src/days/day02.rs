@@ -24,7 +24,7 @@ pub fn part1(input: &str) -> u32 {
 }
 
 /**
- * ...
+ * Find an arrangement to maximize the program total travel distance.
  */
 pub fn part2(input: &str) -> u32 {
     let waypoints_rotated = format!("{}{}", &WAYPOINTS[..1], &WAYPOINTS[1..].chars().rev().collect::<String>()); // roygbv -> rvbgyo
